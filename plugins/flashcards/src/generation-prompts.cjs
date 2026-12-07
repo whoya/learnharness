@@ -104,6 +104,7 @@ Use only facts supported by the supplied source; do not invent facts, URLs, medi
 
 // Shared representation and worker completion mechanics, not card-writing theory.
 const outputProtocol = [
+  'Language: write every fact name, statement, question and answer in the language the supplied source material is written in (graph statements or Markdown), even though these instructions are in English. Keep technical terms, commands, code and identifiers exactly as the source writes them.',
   'Questions and answers render as Markdown: headings, lists, tables, inline code, fenced code, LaTeX math and Mermaid diagrams are available.',
   'Math: use LaTeX for mathematical formulas, symbols and variables; $...$ inline, or $$ delimiters on their own lines for display math.',
   'Literal dollars: escape prose/currency as \\$20; use inline code for literal tokens such as `$` or `$HOME`. Dollars inside code stay literal without extra escaping.',

@@ -20,6 +20,8 @@ test('both workers use the canonical prompt compositions with each shared sectio
   assert.equal(prompts.cardWriting.includes('Markdown'), false, 'representation details stay in the output section');
   assert.ok(prompts.outputProtocol.includes('submit_result'));
   assert.ok(prompts.outputProtocol.includes('Markdown'));
+  assert.match(prompts.outputProtocol, /language the supplied source material is written in/, 'cards follow the source language, not the English instructions');
+  assert.equal(/language the supplied source/.test(prompts.cardWriting), false, 'language rule lives in the output section');
 });
 
 test('shared card-writing framework explains target selection, retrieval design, fair answers and cue-set quality', () => {
